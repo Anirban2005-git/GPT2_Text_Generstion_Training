@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # GPT-2 Text Generation
 
@@ -63,3 +64,6 @@ The training dataset contains only five paragraphs. A larger and more diverse da
 
 ## Conclusion
 This project demonstrates the process of fine-tuning a pretrained GPT-2 model using a custom dataset for text generation.
+=======
+# GPT2_Text_Generstion_Training
+>>>>>>> 0a1050d825712b651e8eee015a3dbe4744799240

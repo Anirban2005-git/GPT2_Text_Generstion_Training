@@ -1,0 +1,10 @@
+
+Artificial Intelligence is transforming the modern world. It allows computers to learn from data, recognize patterns, and solve complex problems.
+
+Machine learning is an important branch of artificial intelligence. It enables systems to improve their performance through experience without being explicitly programmed for every task.
+
+Deep learning uses neural networks with multiple layers to understand complex patterns. It is widely used in image recognition, speech processing, and natural language processing.
+
+Generative AI can create new content such as text, images, music, and computer code. Models like GPT use large amounts of text to learn language patterns and generate meaningful responses.
+
+Python is a popular programming language for artificial intelligence and machine learning. Its libraries make it easier to build, train, and evaluate intelligent applications.

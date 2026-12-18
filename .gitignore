@@ -1,0 +1,9 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+outputs/
+gpt2-final-model/model.safetensors
+.ipynb_checkpoints/

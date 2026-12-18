@@ -2,7 +2,7 @@
 from gradio_client import Client
 
 # Connect to the GPT-2 model running in Google Colab
-COLAB_URL = "https://b77bf3909fee1fa3b1.gradio.live"
+COLAB_URL = "https://8a27bdbbf23c7adc79.gradio.live"
 
 print("=" * 50)
 print("GPT-2 TEXT GENERATION PROJECT")
